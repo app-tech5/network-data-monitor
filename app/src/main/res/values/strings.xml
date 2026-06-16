@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Data Monitor</string>
+    <string name="permission_hint">Autorisez l\'accès aux statistiques d\'utilisation pour voir la consommation par app.</string>
+    <string name="grant_access">Ouvrir les réglages</string>
+    <string name="header">Consommation internet cumulée (depuis le démarrage)</string>
+    <string name="empty">Aucune donnée — vérifiez la permission ci-dessus.</string>
+</resources>
